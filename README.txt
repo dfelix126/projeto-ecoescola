@@ -87,22 +87,7 @@ PASSO 9 - Construção do formulário
   de for e id. Também aplicamos a classe .campo aos campos e
   a classe .botao ao botão de envio.
 
-PASSO 10 - Revisão e correções
-  Depois de pronto, revisamos o site e fizemos os seguintes
-  ajustes:
-    - Removemos os <span> e <h3> soltos dentro do <ul> em
-      contato.html e passamos a usar <ul> e <li> dentro de um
-      cartão.
-    - Trocamos "font: arial" por "font: inherit" na classe
-      .campo e ajustamos o padding para 11px 12px.
-    - Corrigimos o título da página inicial, que dizia
-      "PortalEcoEscola", para "EcoEscola".
-    - Adicionamos :focus-visible ao menu e ao botão, para que
-      quem navega pelo teclado veja onde está.
-    - Incluímos uma regra @media para que o site apresente uma
-      única coluna em celulares.
-
-PASSO 11 - Conferência final
+PASSO 10 - Conferência final
   Por fim, verificamos os requisitos obrigatórios: tags
   semânticas, imagens com texto alternativo, formulário
   acessível com label e for/id, seletores CSS variados e foco
@@ -269,11 +254,6 @@ BOTÃO
 RODAPÉ
   footer         Degradê azul, texto verde escuro centralizado.
 
-RESPONSIVIDADE
-  @media (max-width: 700px)
-    .blocos vira 1 coluna e .cartao-form volta ao fluxo
-    normal, para o site ficar legível no celular.
-
 
 --------------------------------------------------------------
 7. MAPA DO SITE
@@ -324,8 +304,6 @@ EcoEscola
     atributo, agrupamento, universal, pseudo-classes)
 [x] :focus visível nos campos, links do menu e botão
 [x] Idioma definido (lang="pt-BR") e viewport para celular
-[x] Layout responsivo com @media
-
 
 --------------------------------------------------------------
 9. COMO VISUALIZAR
