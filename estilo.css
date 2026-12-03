@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f7f3;
+    color: #26352d;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO
+   HTML: <header>, <h1> e <p>
+   Não é necessário criar classes para esses elementos*/
+
+header {
+    background: linear-gradient(135deg, #176b4b, #23966a);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    color: rgb(217, 240, 8);
+    font-size: 2.3rem;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 1rem;
+}
+
+/* MENU DE NAVEGAÇÃO
+   HTML: <nav>, <ul>, <li> e <a> */
+
+nav {
+    background-color: #12543b;
+    padding: 12px 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+nav a:focus-visible,
+.botao:focus-visible {
+    outline: 3px solid #d9f008;
+    outline-offset: 2px;
+}
+nav a:hover,
+nav a[aria-current="page"] {
+    background: linear-gradient(35deg, #295097, #6798f3);
+}
+
+/*CONTEÚDO PRINCIPAL
+   HTML: <main> e <section class="cartao">
+   A classe .cartao é reutilizada nas seções das quatro páginas. dentro da classe main ajusta a largura dps blocos*/
+
+main {
+    width: 95%;
+    max-width: 1500px;
+    margin: 35px auto;
+}
+/* classe blocos criada para dividir as sections em blocos em não em listas*/
+.blocos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+.cartao {
+    background: linear-gradient(35deg, #f1f3f3, #6798f3);
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(20, 70, 45, 0.08);
+}
+
+.cartao h2 {
+    color: #0d4a33;
+    margin-bottom: 12px;
+    font-size: 1.45rem;
+    width: 600px;
+    min-width: 300px;
+}
+
+.cartao p {
+    margin-bottom: 12px;
+}
+
+.cartao ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 10px 0 14px;
+}
+
+.cartao li {
+    margin-bottom: 6px;
+}
+
+.cartao img.imagem-destaque {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 800px;
+  object-fit: cover;
+  margin: 22px auto 0;
+  border-radius: 10px;
+}
+
+
+.cartao img {
+    display: grid;
+    width: min(100%, 620px);
+    height: auto;
+    margin: 22px auto 0;
+    border-radius: 10px;
+}
+
+
+
+/* FORMULÁRIO
+   HTML: <form class="formulario">
+   A classe identifica o formulário; fieldset e legend são
+   estilizados diretamente pelas próprias tags*/
+
+.formulario {
+    margin-top: 42px;
+}
+
+fieldset {
+    border: 1px solid #c9ddd0;
+    border-radius: 9px;
+    padding: 18px;
+    margin-bottom: 18px;
+    border: 1px solid #c9ddd0; 
+  box-shadow: 0 2px 55px hsl(219, 85%, 68%, 0.6);
+}
+
+legend {
+    color: #176b4b;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+/* HTML: <input class="campo">, <select class="campo">
+   e <textarea class="campo">. Uma classe atende aos três. */
+
+.campo {
+    display: block;
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #b8cfc0;
+    border-radius: 7px;
+    background-color: #fff;
+    color: #1a2f57;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.campo:focus {
+    outline: 2px solid hsl(219, 85%, 68%);
+}
+
+textarea.campo {
+    resize: vertical;
+}
+
+/* HTML: <button class="botao"> */
+
+.botao {
+    display: inline-block;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px 22px;
+    background-color: #176b4b;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.botao:hover {
+    background-color: #6798f3;
+    transform: translateY(-1px);
+}
+
+/* RODAPÉ
+   HTML: <footer> e <p>*/
+
+footer {
+    background: linear-gradient(35deg, #f1f3f3, #6798f3);
+    color: #104d36;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 0;
+}
